@@ -1,0 +1,8 @@
+{
+  "name": "SEJARAH INTERAKTIF - Proklamasi Kemerdekaan Indonesia",
+  "description": "Aplikasi chatbot pembelajaran sejarah interaktif untuk siswa-siswi Kelas XI UPT SMKN 5 Pinrang yang menelusuri jejak Proklamasi Kemerdekaan Indonesia 17 Agustus 1945.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

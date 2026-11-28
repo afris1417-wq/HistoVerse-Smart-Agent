@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% {
+      opacity: 0.4;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.75;
+      transform: scale(1.05);
+    }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-pulseGlow {
+    animation: pulseGlow 6s ease-in-out infinite;
+  }
+}
+
+:root {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --color-midnight: #101C38;
+  --color-royal: #263D70;
+  --color-indigo: #394D91;
+  --color-violet: #6656B9;
+  --color-lavender: #9C8AE8;
+  --color-cloud: #F6F7FC;
+  --color-ice: #DCE9F8;
+  --color-gold: #D9C18A;
+  --color-gray: #E8EAF2;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F6F7FC;
+  background-image: 
+    radial-gradient(rgba(38, 61, 112, 0.07) 1.2px, transparent 1.2px),
+    linear-gradient(to bottom, #FFFFFF 0%, #F6F7FC 400px, #F6F7FC 100%);
+  background-size: 24px 24px, 100% 100%;
+  color: #101C38;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-ui {
+  font-family: var(--font-inter);
+}
+
+/* Elite Web Designer Glassmorphic & Vector Badges */
+.glass-nav {
+  background: rgba(16, 28, 56, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(156, 138, 232, 0.18);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid #E8EAF2;
+}
+
+.glass-dark {
+  background: rgba(16, 28, 56, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(156, 138, 232, 0.22);
+}
+
+.glass-aurora {
+  background: linear-gradient(135deg, rgba(38, 61, 112, 0.75) 0%, rgba(102, 86, 185, 0.45) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(217, 193, 138, 0.35);
+}
+
+/* Vector Geometric Background Patterns */
+.bg-tech-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(156, 138, 232, 0.22) 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+}
+
+/* Custom refined scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D9D2C5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C2B8A3;
+}
+
+@media print {
+  header, footer, button, nav {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}
